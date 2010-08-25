@@ -1,3 +1,19 @@
+h1. Installing .less
+
+h2. Nu
+
+Dotless is available through the nu package system. Just hit 
+
+```bat
+nu install dotless
+```
+and you'll get the dotless compiler installed to your PATH and the dotless.Core.dll will be placed in your <currentdir>/lib/dotless folder. 
+[[More info on nu and dotless|http://www.tigraine.at/2010/08/25/the-fastest-way-to-install-dotless-nubular-nu/]]
+
+h2. Download binary release
+
+Just head to our [[downloads page|http://github.com/dotless/dotless/downloads]] and grab the latest package, just copy the files to your project folder.
+
 h1. Using .less
 
 h2. From the command line
