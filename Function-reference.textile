@@ -84,6 +84,13 @@ complement(color)
 ```
 Returns the complement of a color
 
+h2. contrast
+
+```css
+contrast(color, [light=white], [dark=black], [threshold=0.5])
+```
+Returns either `light` or `dark` , depending on the lightness of `color`.
+
 h2. grayscale
 
 ```css
