@@ -1,5 +1,10 @@
 h1. Installing .less
 
+h2. NuGet
+```
+PM> Install-Package dotless
+```
+
 h2. Nu
 
 Dotless is available through the nu package system. Just hit 
