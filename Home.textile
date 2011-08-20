@@ -1,4 +1,4 @@
-h1. Installing .less
+h1. Installing ..less
 
 h2. NuGet
 ```
