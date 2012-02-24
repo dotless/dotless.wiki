@@ -1,1 +1,1 @@
-* "Graphite, a frontend framework":http://graphite.estate.nl/
+* [Graphite, a frontend framework](http://graphite.estate.nl)
