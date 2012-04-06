@@ -1,0 +1,53 @@
+h1. Using .less
+
+h2. From the command line
+
+The command line tool is dotless.Compiler.exe, and it looks something like this:
+
+```bat
+$ dotless.Compiler source [destination]
+```
+
+The source is the .LESS file you want to compile, and the destination is the (optional) CSS file you want to compile it to. If you don't specify a destination, dotless.Compiler will base it on the source you specified. If the extension of the source file is ".less" you can optionally omit it:
+
+```bat
+$ dotless.Compiler style.less style.css
+$ dotless.Compiler style
+```
+
+Are equivalent.
+
+h2. Watching
+
+dotless.Compiler also comes with an option to watch your .less files for any change, and recompile it automatically:
+
+```bat
+$ dotless.Compiler style.less --watch
+```
+
+Now, whenever you save your file, or any file which it imports, dotless.Compiler will re-compile it. If there are errors, it will ask you to fix them before continuing.
+
+```bat
+Compiling style.less -> style.css [Done]
+Hit Enter to stop watching
+Watching style.less for changes
+Watching import.less for changes
+Found change in 'style.less'. Recompiling...
+Compiling style.less -> style.css [Done]
+```
+
+h2. From code
+
+Add a reference to dotless.Core.dll
+
+```c#
+Less.Parse("div { width: 1 + 1 }");
+```
+
+which will output
+
+```css
+div {
+  width: 2;
+}
+```
