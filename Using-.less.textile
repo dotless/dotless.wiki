@@ -36,6 +36,25 @@ Found change in 'style.less'. Recompiling...
 Compiling style.less -> style.css [Done]
 ```
 
+h2. Using our ASP handler
+
+Add a reference to dotless.Core.dll
+
+Then add the following to your web.config
+```
+<add type="dotless.Core.LessCssHttpHandler,dotless.Core" validate="false" path="*.LESS" verb="*" />
+```
+This tells ASP to use our handler for all files ending in .less.
+Next, to configure the handler add the following in the configSections section of your web.config
+```
+<section name="dotless"	type="dotless.Core.configuration.DotlessConfigurationSectionHandler,dotless.Core" />
+```
+and now you can configure less parameters in the following section
+```
+<dotless minifyCss="false"
+	cache="true" />
+```
+
 h2. From code
 
 Add a reference to dotless.Core.dll
