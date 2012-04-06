@@ -1,0 +1,34 @@
+h1. Differences between less.js and dotless
+
+There are many ways in which dotless offers something more than less.js (see [[Plugins]] and [[Parameters]]) but this page focuses on differences.
+
+h2. Comment support
+
+dotless supports comments in more places than less.js, which will throw a parser error in certain situations. However if you keep comments in sensible places - after rules and before the selectors you are unlikely to notice anything.
+
+h2. Bugs
+
+The following unfixed less.js bugs are fixed in dotless 
+
+[[Cannot compile "@media only screen and (-o-min-device-pixel-ratio: 2/1)"|https://github.com/cloudhead/less.js/issues/717]]
+[[Added -khtml support for @keyframes|https://github.com/cloudhead/less.js/pull/712]]
+[[Variable in url(..) not possible|https://github.com/cloudhead/less.js/issues/190]]
+[[lowercased transform-functions ie: rotateX() becomes rotatex() in mixin|https://github.com/cloudhead/less.js/issues/628]]
+
+h2. Named Arguments
+
+as in [[Bug 619 in less.js|https://github.com/cloudhead/less.js/pull/619]]
+
+In dotless it is possible to specify named arguments, e.g.
+```css
+.mixin(@backColor, @foreColor) {
+  background: @backColor;
+  color: @foreColor;
+}
+
+.mixin(@foreColor:blue, @backColor:red);
+```
+
+h2. Scoping
+
+We currently believe their are some scope bugs in less.js because we do not believe the features are by design. In dotless a variable has its own scope and referencing the same variable in different locations shouldn't cause the variable to be re-evaluated in the context of the caller (that is what functions and mixins are for). [[This is sumarised in a bug against us.|https://github.com/dotless/dotless/issues/144]]
