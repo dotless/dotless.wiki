@@ -36,3 +36,11 @@ We currently believe their are some scope bugs in less.js because we do not beli
 h2. JavaScript Support
 
 In less.js you can use the backquote in order to execute JavaScript. This is not supported in dotless.
+
+h2. Color compression
+
+In dotless we favour the color keyword over the hex code, if one matches. When compressing it chooses whichever is shorter.. e.g. #FFF, #FFFFFF, white then #FFF will be chosen, but in the case of red, the keyword red will be used.
+
+In less.js every colour is replaced with a hex code.
+
+If this produced a problem for someone we would change it.
