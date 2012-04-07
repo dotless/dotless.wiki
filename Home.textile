@@ -6,7 +6,7 @@ We aim to stay compatible with less.js and our major version number matches less
 * [[Using .less]]
 * [[Parameters]]
 * [[Plugins]]
-* [[Language Reference|language-reference]]
+* [[Language Reference|language-reference]] (Note, currently out-of-date, [[less.js documentation|http://lesscss.org/]] is more up-to-date
 * [[Function Reference|Function-reference]]
 * [[Frameworks that use DotLess]]
 * [[Differences between .less and less.js|less-js-differences]]
