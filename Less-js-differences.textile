@@ -14,6 +14,7 @@ The following unfixed less.js bugs are fixed in dotless
 [[Added -khtml support for @keyframes|https://github.com/cloudhead/less.js/pull/712]]
 [[Variable in url(..) not possible|https://github.com/cloudhead/less.js/issues/190]]
 [[lowercased transform-functions ie: rotateX() becomes rotatex() in mixin|https://github.com/cloudhead/less.js/issues/628]]
+[[font-face does not work in mixins|https://github.com/cloudhead/less.js/issues/699]]
 
 h2. Named Arguments
 
