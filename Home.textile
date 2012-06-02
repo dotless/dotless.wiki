@@ -2,8 +2,8 @@
 
 We aim to stay compatible with less.js and our major version number matches less.js - so dotless 1.3.0 supports the same language features as less.js 1.3.0. See the [[section on differences|less-js-differences]] for more info.
 
-* [[Installing .less]]
-* [[Using .less]]
+* [[Installing .less|Installing dotless]]
+* [[Using .less|Using dotless]]
 * [[Parameters]]
 * [[Plugins]]
 * [[Language Reference|language-reference]] (Note, currently out-of-date, [[less.js documentation|http://lesscss.org/]] is more up-to-date
