@@ -18,7 +18,7 @@ The following unfixed less.js bugs are fixed in dotless
 
 h2. Named Arguments
 
-as in [[Bug 619 in less.js|https://github.com/cloudhead/less.js/pull/619]]
+This has now been checked into less.js and will be included in the release after 1.3.0. When that is released this section should be removed.
 
 In dotless it is possible to specify named arguments, e.g.
 ```css
