@@ -14,18 +14,18 @@ To run a plugin, use the -p parameter. The format is -p:PluginName[:Parameter1=A
 
 e.g.
 
-dotless.Compiler.exe -p:Rtl:forceRtlTransform=true,onlyReversePrefixedRules=true
+    dotless.Compiler.exe -p:Rtl:forceRtlTransform=true,onlyReversePrefixedRules=true
 
 ### Through the ASP handler
 
 The dotless config section can be expanded to include the plugins, e.g.
 
->   <dotless minifyCss="true" cache="false" handleWebCompression="true">
->     <plugin name="Rtl">
->       <pluginParameter name="onlyReversePrefixedRules" value="false" />
->       <pluginParameter name="forceRtlTransform" value="false" />
->     </plugin>      
->   </dotless>
+    <dotless minifyCss="true" cache="false" handleWebCompression="true">
+      <plugin name="Rtl">
+        <pluginParameter name="onlyReversePrefixedRules" value="false" />
+        <pluginParameter name="forceRtlTransform" value="false" />
+      </plugin>      
+    </dotless>
 
 The plugin node takes an additional attribute "assembly" which can specify the name of the assembly to load the plugin from, if it is not one of the bundled dotless plugins.
 
