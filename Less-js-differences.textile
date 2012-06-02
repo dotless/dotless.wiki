@@ -30,6 +30,17 @@ In dotless it is possible to specify named arguments, e.g.
 .mixin(@foreColor:blue, @backColor:red);
 ```
 
+h2. Support for parent (&) operator
+
+In 1.3.0.3 better support for for & operator was brought to dotless (see [[dotless bug|https://github.com/dotless/dotless/issues/171]]). This fixed the following outstanding less.js bugs..
+
+* [[https://github.com/cloudhead/less.js/issues/774]]
+* [[https://github.com/cloudhead/less.js/issues/299]]
+* [[https://github.com/cloudhead/less.js/issues/639]]
+* [[https://github.com/cloudhead/less.js/issues/704]]
+* [[https://github.com/cloudhead/less.js/pull/705]]
+* [[https://github.com/cloudhead/less.js/issues/749]]
+
 h2. Scoping
 
 We currently believe their are some scope bugs in less.js because we do not believe the features are by design. In dotless a variable has its own scope and referencing the same variable in different locations shouldn't cause the variable to be re-evaluated in the context of the caller (that is what functions and mixins are for). [[This is sumarised in a bug against us.|https://github.com/dotless/dotless/issues/144]]
