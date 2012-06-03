@@ -43,6 +43,20 @@ Returns either `light` or `dark` , depending on the lightness of `color`.
 
 Not supported by less.js
 
+h3. darken
+
+```css
+darken(color, amount)
+```
+Modifies the brightness of a color (negative - see lighten).
+
+h3. desaturate
+
+```css
+desaturate(color, amount)
+```
+Modifies the saturation of a color (negative - see saturate).
+
 h3. grayscale/greyscale
 
 ```css
@@ -85,12 +99,21 @@ Returns or modifies the hue of a color.
 
 Modifying the hue is not supported by less.js
 
+h3. lighten
+
+```css
+lighten(color, amount)
+```
+Modifies the brightness of a color (positive - see darken).
+
 h3. lightness
 
 ```css
 lightness(color, [amount])
 ```
-Returns or modifies the brightness of a color
+Returns or modifies the brightness of a color.
+
+Modifying the hue is not supported by less.js
 
 h3. mix
 
@@ -129,12 +152,21 @@ rgba(c,a)(color, alpha)
 ```
 Changes the alpha component of the specified color.
 
+h3. saturate
+
+```css
+saturate(color, amount)
+```
+Modifies the saturation of a color (positive - see desaturate).
+
 h3. saturation
 
 ```css
 saturation(color, [amount])
 ```
-Returns or modifies the saturation of a color
+Returns or modifies the saturation of a color.
+
+Modifying is not supported by less.js
 
 h3. spin
 
@@ -188,6 +220,40 @@ hex(number)
 
 Returns the hex version of a number. Note that the number will be clamped to one between 0 and 255.
 
+h3. increment
+
+```css
+increment(number)
+```
+
+Adds 1 onto the number and returns it
+
+h3. percentage
+
+```css
+percentage(number)
+```
+
+Returns the number as a percentage. e.g. percentage(30%) => 30%, percentage(0.3) => 30%
+
+h3. pow
+
+```css
+pow(number, number)
+```
+
+Calculates the power, e.g. pow(2,3) => 8
+
+Not supported by less.js
+
+h3. round
+
+```css
+round(number)
+```
+
+Rounds the number, e.g. round(1.4) => 1, round(1.6) => 2
+
 h2. String Functions
 
 h3. %
@@ -217,3 +283,69 @@ formatstring(string, args...)
 ```
 
 the equivalent of the C# format string. Consider using string interpolation.
+
+h2. Is Functions
+
+h3. iscolor
+
+```css
+iscolor(anything)
+```
+
+returns true if the parameter is a color, otherwise it returns false
+
+h3. isem
+
+```css
+isem(anything)
+```
+
+returns true if the parameter is in the em unit, otherwise it returns false
+
+h3. iskeyword
+
+```css
+iskeyword(anything)
+```
+
+returns true if the parameter is a color, otherwise it returns false
+
+h3. isnumber
+
+```css
+isnumber(anything)
+```
+
+returns true if the parameter is a number, otherwise it returns false
+
+h3. ispercentage
+
+```css
+ispercentage(anything)
+```
+
+returns true if the parameter is in the % unit, otherwise it returns false
+
+h3. ispixel
+
+```css
+ispixel(anything)
+```
+
+returns true if the parameter is in the px unit, otherwise it returns false
+
+h3. isstring
+
+```css
+isstring(anything)
+```
+
+returns true if the parameter is a string, otherwise it returns false
+
+h3. isurl
+
+```css
+isurl(anything)
+```
+
+returns true if the parameter is a url, otherwise it returns false
