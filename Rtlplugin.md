@@ -29,3 +29,5 @@ in RTL.
 The plugin works in 2 ways, explicit and implicit, controlled by the "onlyReversePrefixedRules" parameter. If the parameter is true then only rules prefixed with -ltr-reverse- and -rtl-reverse- will be reversed. If the parameter is false then left,right,margin,border,padding,float will be reversed.
 
 Prefixing the rule with just -rtl- or -ltr- will make the rule only apply to that specific direction.
+
+Whether you are RTL or LTR is determined by 1. If the current culture of thread is a RTL language then it is RTL, otherwise it is LTR. 2. using the ForceRtlTransform parameter, this forces the plugin into RTL mode.
