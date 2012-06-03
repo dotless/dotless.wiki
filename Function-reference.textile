@@ -14,14 +14,25 @@ h3. blue
 ```css
 blue(color, [amount])
 ```
-Returns or modifies the blue component of a color
+Returns or modifies the blue component of a color.
+
+Not supported by less.js
+
+h3. color
+
+```css
+color(string)
+```
+Converts a color string (e.g. "#33aaee") to a color.
 
 h3. complement
 
 ```css
 complement(color)
 ```
-Returns the complement of a color
+Returns the complement of a color.
+
+Not supported by less.js
 
 h3. contrast
 
@@ -30,20 +41,26 @@ contrast(color, [light=white], [dark=black], [threshold=0.5])
 ```
 Returns either `light` or `dark` , depending on the lightness of `color`.
 
+Not supported by less.js
+
 h3. grayscale/greyscale
 
 ```css
 grayscale(color)
 greyscale(color)
 ```
-Converts a color to grayscale
+Converts a color to grayscale.
+
+grayscale not supported by less.js
 
 h3. green
 
 ```css
 green(color, [amount])
 ```
-Returns or modifies the green component of a color
+Returns or modifies the green component of a color.
+
+Not supported by less.js
 
 h3. hsl
 
@@ -64,7 +81,9 @@ h3. hue
 ```css
 hue(color, [amount])
 ```
-Returns or modifies the hue of a color
+Returns or modifies the hue of a color.
+
+Modifying the hue is not supported by less.js
 
 h3. lightness
 
@@ -85,7 +104,9 @@ h3. red
 ```css
 red(color, [amount])
 ```
-Returns or modifies the red component of a color
+Returns or modifies the red component of a color.
+
+Not supported by less.js
 
 h3. rgb
 
@@ -115,6 +136,15 @@ saturation(color, [amount])
 ```
 Returns or modifies the saturation of a color
 
+h3. spin
+
+```css
+spin(color, amount)
+```
+Modifies the hue of a color (same as hue).
+
+Not supported by less.js
+
 h2. Number Functions
 
 h3. abs
@@ -124,6 +154,8 @@ abs(number)
 ```
 returns the absolute of a number
 
+Not supported by less.js
+
 h3. add
 
 ```css
@@ -132,3 +164,56 @@ add(number1, [number2, [number3...]])
 
 Adds together all the parameters and returns the result.
 
+h3. ceil
+
+```css
+ceil(number)
+```
+
+Returns the ceiling of a number (e.g. 1.1 => 2)
+
+h3. floor
+
+```css
+floor(number)
+```
+
+Returns the floor of a number (e.g. 1.8 => 1)
+
+h3. hex
+
+```css
+hex(number)
+```
+
+Returns the hex version of a number. Note that the number will be clamped to one between 0 and 255.
+
+h2. String Functions
+
+h3. %
+
+```css
+%(string, args...)
+```
+
+Specify a string using C format identifiers, e.g. %d, %s, %a and the args will be filled into the placeholders.
+
+Consider using string interpolation instead (e.g. "...@{variable}...")
+
+h3. e
+
+```css
+e(string)
+```
+
+Removes the quotes from a string, e.g. e("string") => string
+
+If the string is explicit, consider using ~ in front of the string to remove the quotes instead (e.g. ~"string" => string).
+
+h3. formatstring
+
+```css
+formatstring(string, args...)
+```
+
+the equivalent of the C# format string. Consider using string interpolation.
