@@ -1,106 +1,134 @@
 h1. Functions
 
-h2. hue
+h2. Color Functions
+
+h3. alpha
 
 ```css
-hue(color, [amount])
+alpha(color, [amount])
 ```
-Returns or modifies the hue of a color
+Returns or modifies the alpha of a color
 
-h2. saturation
-
-```css
-saturation(color, [amount])
-```
-Returns or modifies the saturation of a color
-
-h2. lightness
-
-```css
-lightness(color, [amount])
-```
-Returns or modifies the brightness of a color
-
-h2. red
-
-```css
-red(color, [amount])
-```
-Returns or modifies the red component of a color
-
-h2. green
-
-```css
-green(color, [amount])
-```
-Returns or modifies the green component of a color
-
-h2. blue
+h3. blue
 
 ```css
 blue(color, [amount])
 ```
 Returns or modifies the blue component of a color
 
-h2. rgb
-
-```css
-rgb(red, green, blue)
-```
-Returns a color with the specified red, green and blue components
-
-h2. rgba(r,g,b,a)
-
-```css
-rgba(r,g,b,a)(red, green, blue, alpha)
-```
-Returns a color with the specified red, green, blue and alpha components
-
-h2. rgba(c,a)
-
-```css
-rgba(c,a)(color, alpha)
-```
-Changes the alpha component of the specified color.
-
-h2. hsl
-
-```css
-hsl(hue, saturation, lightness)
-```
-Returns a color with the specified hue, saturation and lightness components
-
-h2. hsla
-
-```css
-hsla(hue, saturation, lightness, alpha)
-```
-Returns a color with the specified hue, saturation, lightness and alpha components
-
-h2. complement
+h3. complement
 
 ```css
 complement(color)
 ```
 Returns the complement of a color
 
-h2. contrast
+h3. contrast
 
 ```css
 contrast(color, [light=white], [dark=black], [threshold=0.5])
 ```
 Returns either `light` or `dark` , depending on the lightness of `color`.
 
-h2. grayscale
+h3. grayscale/greyscale
 
 ```css
 grayscale(color)
+greyscale(color)
 ```
 Converts a color to grayscale
 
-h2. mix
+h3. green
+
+```css
+green(color, [amount])
+```
+Returns or modifies the green component of a color
+
+h3. hsl
+
+```css
+hsl(hue, saturation, lightness)
+```
+Returns a color with the specified hue, saturation and lightness components
+
+h3. hsla
+
+```css
+hsla(hue, saturation, lightness, alpha)
+```
+Returns a color with the specified hue, saturation, lightness and alpha components
+
+h3. hue
+
+```css
+hue(color, [amount])
+```
+Returns or modifies the hue of a color
+
+h3. lightness
+
+```css
+lightness(color, [amount])
+```
+Returns or modifies the brightness of a color
+
+h3. mix
 
 ```css
 mix(color1, color2, [weight = 50%])
 ```
 Mix two colors together
+
+h3. red
+
+```css
+red(color, [amount])
+```
+Returns or modifies the red component of a color
+
+h3. rgb
+
+```css
+rgb(red, green, blue)
+```
+Returns a color with the specified red, green and blue components
+
+h3. rgba(r,g,b,a)
+
+```css
+rgba(r,g,b,a)(red, green, blue, alpha)
+```
+Returns a color with the specified red, green, blue and alpha components
+
+h3. rgba(c,a)
+
+```css
+rgba(c,a)(color, alpha)
+```
+Changes the alpha component of the specified color.
+
+h3. saturation
+
+```css
+saturation(color, [amount])
+```
+Returns or modifies the saturation of a color
+
+h2. Number Functions
+
+h3. abs
+
+```css
+abs(number)
+```
+returns the absolute of a number
+
+h3. add
+
+```css
+add(number1, [number2, [number3...]])
+```
+
+Adds together all the parameters and returns the result.
+
