@@ -1,0 +1,89 @@
+To extend dotless through its plugin mechanism 3 different parts are required.
+
+# A functionplugin for registering functions
+# A function implementation (or many)
+# Configuration
+
+h2. Plugin
+
+Define a named object of type IFunctionPlugin responsible for registering functions
+
+```csharp
+[DisplayName("UtilPlugins")]
+public class UtilPlugins : IFunctionPlugin
+{
+    public Dictionary<string, Type> GetFunctions()
+    {
+        return new Dictionary<string, Type> 
+        {
+            { "rnd", typeof(RandomFunction) }
+        };
+    }
+}
+```
+
+Here a single function named "rnd" is registered mapping it to the RandomFunction class.
+
+h2. Function
+
+Define an object of type Function and implement the Evaluate method.
+
+```csharp
+public class RandomFunction : Function
+{
+    readonly Random random = new Random();
+
+    protected override Node Evaluate(Env env)
+    {
+	Guard.ExpectNumArguments(2, Arguments.Count(), this, Location);
+	Guard.ExpectNode<Number>(Arguments[0], this, Arguments[0].Location);
+	Guard.ExpectNode<Number>(Arguments[1], this, Arguments[1].Location);
+
+	var min = Arguments[0] as Number;
+	var max = Arguments[1] as Number;
+
+	return new Number(random.NextDouble() * (max.Value - min.Value) + min.Value, max.Unit);
+    }
+}
+```
+
+Here we expect exactly to arguments both of type Number. We return a Number with a random value between the two arguments. The unit of second specified Number is used for our return value.
+
+h2. Configuration
+
+h3. ASP.NET Registration
+
+Register a plugin by adding the following to your web.config using the name of your plugin.
+
+```xml
+<?xml version="1.0"?>
+<configuration>
+  ...
+    <dotless minifyCss="true|false" cache="true|false">
+        <plugin name="UtilsPlugins" assembly="Company.Plugins" />
+    </dotless>
+  ...
+</configuration>
+```
+
+h3. In code
+
+Register a plugin by adding the plugin class to your dotless configuration.
+
+
+```csharp
+DotlessConfiguration config = ...;
+config.Plugins.Add(new GenericPluginConfigurator<MakeRedPlugin>());
+```
+
+h2. Usage
+
+*input*
+```css
+margin: rnd(100px, 200px)
+```
+
+*output*
+```css
+margin: 167px /* a random value between 100px and 200px */
+```
