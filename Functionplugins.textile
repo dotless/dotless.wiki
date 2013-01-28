@@ -73,7 +73,7 @@ Register a plugin by adding the plugin class to your dotless configuration.
 
 ```csharp
 DotlessConfiguration config = ...;
-config.Plugins.Add(new GenericPluginConfigurator<MakeRedPlugin>());
+config.Plugins.Add(new GenericPluginConfigurator<UtilPlugins>());
 ```
 
 h2. Usage
