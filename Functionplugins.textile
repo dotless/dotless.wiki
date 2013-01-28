@@ -60,7 +60,7 @@ Register a plugin by adding the following to your web.config using the name of y
 <configuration>
   ...
     <dotless minifyCss="true|false" cache="true|false">
-        <plugin name="UtilsPlugins" assembly="Company.Plugins" />
+        <plugin name="UtilPlugins" assembly="Company.Plugins" />
     </dotless>
   ...
 </configuration>
