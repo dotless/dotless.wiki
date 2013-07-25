@@ -43,7 +43,7 @@ In 1.3.0.3 better support for for & operator was brought to dotless (see [[dotle
 
 h2. Scoping
 
-We currently believe their are some scope bugs in less.js because we do not believe the features are by design. In dotless a variable has its own scope and referencing the same variable in different locations shouldn't cause the variable to be re-evaluated in the context of the caller (that is what functions and mixins are for). [[This is sumarised in a bug against us.|https://github.com/dotless/dotless/issues/144]]
+We currently believe there are some scope bugs in less.js because we do not believe the features are by design. In dotless a variable has its own scope and referencing the same variable in different locations shouldn't cause the variable to be re-evaluated in the context of the caller (that is what functions and mixins are for). [[This is sumarised in a bug against us.|https://github.com/dotless/dotless/issues/144]]
 
 h2. JavaScript Support
 
