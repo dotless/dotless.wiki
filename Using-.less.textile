@@ -42,7 +42,7 @@ Add a reference to dotless.Core.dll
 
 Then add the following to your web.config
 ```
-<add type="dotless.Core.LessCssHttpHandler,dotless.Core" validate="false" path="*.LESS" verb="*" />
+<add name="less-handler" type="dotless.Core.LessCssHttpHandler,dotless.AspNet" path="*.LESS" verb="*" />
 ```
 This tells ASP to use our handler for all files ending in .less.
 Next, to configure the handler add the following in the configSections section of your web.config
