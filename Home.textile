@@ -1,6 +1,6 @@
-.less / dotless is a port of the ruby Less compiler and later the [[JavaScript less compiler|https://github.com/cloudhead/less.js]].
+Note: This documentation is currently somewhat outdated...
 
-We aim to stay compatible with less.js and our major version number matches less.js - so dotless 1.3.0 supports the same language features as less.js 1.3.0. See the [[section on differences|less-js-differences]] for more info.
+.less / dotless is a port of the ruby Less compiler and later the [[JavaScript less compiler|https://github.com/cloudhead/less.js]].
 
 * [[Installing dotless|Installing .less]]
 * [[Using dotless|Using .less]]
