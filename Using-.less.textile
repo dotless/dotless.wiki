@@ -54,7 +54,7 @@ and now you can configure less parameters in the following section
 <dotless minifyCss="false"
 	cache="true" />
 ```
-If you are running your application under IIS, keep in mind that application pool needs to have its Managed Pipeline Mode set to Integrated.
+If you are running your application under IIS, keep in mind that the application pool needs to have its Managed Pipeline Mode set to Integrated.
 
 h2. From code
 
