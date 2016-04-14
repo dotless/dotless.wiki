@@ -74,4 +74,4 @@ div {
 
 h2. Other ways
 
-"This blog post":http://tedgustaf.com/en/blog/2010/261/setup-dotless-in-aspnet-project/ is quite comprehensive
+"This blog post":https://tedgustaf.com/blog/2010/setup-dotless-in-aspnet-project/ is quite comprehensive
