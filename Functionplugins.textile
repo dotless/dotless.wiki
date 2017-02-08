@@ -1,6 +1,6 @@
 To extend dotless through its plugin mechanism 3 different parts are required.
 
-# A functionplugin for registering functions
+# A function plugin for registering functions
 # A function implementation (or many)
 # Configuration
 
