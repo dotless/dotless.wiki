@@ -40,7 +40,7 @@ h2. Using our ASP handler
 
 Add a reference to dotless.Core.dll
 
-Then add the following to your web.config
+Then add the following to your web.config under the `<system.webserver>` section, `<handlers>` subsection:
 ```
 <add name="less-handler" type="dotless.Core.LessCssHttpHandler,dotless.AspNet" path="*.LESS" verb="*" />
 ```
