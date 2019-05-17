@@ -1,6 +1,4 @@
-h1. Using .less
-
-h2. From the command line
+## From the command line
 
 The command line tool is dotless.Compiler.exe, and it looks something like this:
 
@@ -17,7 +15,7 @@ $ dotless.Compiler style
 
 Are equivalent.
 
-h2. Watching
+## Watching
 
 dotless.Compiler also comes with an option to watch your .less files for any change, and recompile it automatically:
 
@@ -36,7 +34,7 @@ Found change in 'style.less'. Recompiling...
 Compiling style.less -> style.css [Done]
 ```
 
-h2. Using our ASP handler
+## Using our ASP handler
 
 Add a reference to dotless.Core.dll
 
@@ -56,15 +54,15 @@ and now you can configure less parameters in the following section
 ```
 If you are running your application under IIS, keep in mind that the application pool needs to have its Managed Pipeline Mode set to Integrated.
 
-h2. From code
+## From code
 
-Add a reference to dotless.Core.dll
+This C# code:
 
 ```c#
 Less.Parse("div { width: 1 + 1 }");
 ```
 
-which will output
+will output
 
 ```css
 div {
@@ -72,6 +70,6 @@ div {
 }
 ```
 
-h2. Other ways
+## Other ways
 
-"This blog post":https://tedgustaf.com/blog/2010/setup-dotless-in-aspnet-project/ is quite comprehensive
+Ted Gustaf's article, [SET UP DOTLESS IN A NEW ASP.NET PROJECT](https://tedgustaf.com/blog/2010/setup-dotless-in-aspnet-project/), is quite comprehensive.
